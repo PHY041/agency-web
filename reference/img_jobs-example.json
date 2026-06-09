@@ -1,0 +1,28 @@
+[
+  {"out": "assets/img/v1/hero-object.png", "size": "1536x1024", "quality": "high",
+   "prompt": "Editorial black-and-white fine-art photograph of a single precise matte concrete monolith standing on a seamless bone-white studio backdrop, brutalist minimalism, high-key soft lighting, vast empty negative space on the right two-thirds of the frame, fine film grain, fashion-editorial composition, museum quality, no text, no logo, no people"},
+
+  {"out": "assets/img/v2/hero.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Cinematic dark studio photograph of a single faceted obsidian monolith floating in a near-black void, one thin ice-cyan rim light tracing a single edge, deep shadow falloff, museum gallery lighting, a large calm completely empty dark zone occupying the left half of the frame for text overlay, ultra-premium product render, subtle film grain, photoreal, no text, no logo, no UI"},
+  {"out": "assets/img/v2/vault.png", "size": "1536x1024", "quality": "high",
+   "prompt": "Dark cinematic interior of a minimalist black atelier vault, one sculptural object spotlit on a stone plinth, volumetric soft light beam, deep architectural shadows, moody premium gallery, empty dark polished floor in the foreground, photoreal, no text, no logo, no people"},
+  {"out": "assets/img/v2/instruments.png", "size": "1536x1024", "quality": "high",
+   "prompt": "Macro cinematic still life of precise brushed dark-metal and smoked-glass geometric forms arranged like scientific instruments on a black surface, a single subtle cyan rim highlight, premium product photography, shallow depth of field, deep blacks, no text, no logo"},
+
+  {"out": "assets/img/v3/hero.png", "size": "1536x1024", "quality": "high",
+   "prompt": "Warm editorial still life photograph: an open premium clothbound brand book, layered paper swatches and a terracotta-clay ceramic object resting on a warm bone-linen surface, soft directional morning daylight, generous empty negative space in the upper-left, magazine art direction, tactile analog texture, photoreal, no text, no logo"},
+  {"out": "assets/img/v3/material.png", "size": "1024x1024", "quality": "medium",
+   "prompt": "Macro photograph of layered warm-toned material swatches — cream cardstock, terracotta clay, raw linen and bone paper — overlapping on a bone surface, soft daylight, rich tactile texture, editorial art direction, photoreal, no text, no logo"},
+  {"out": "assets/img/v3/plate.png", "size": "1536x1024", "quality": "high",
+   "prompt": "Minimal warm editorial photograph of a single terracotta-clay sculptural form casting a soft long shadow on a cream plaster wall, warm afternoon daylight, vast negative space, gallery composition, photoreal, no text, no logo, no people"},
+
+  {"out": "assets/img/v4/plate.png", "size": "1536x1024", "quality": "high",
+   "prompt": "High-contrast graphic studio photograph of a single bold abstract sculptural form, strong directional light with one hard crisp shadow, stark off-white seamless background, composition built for a duotone treatment, confident and graphic, photoreal, no text, no logo"},
+  {"out": "assets/img/v4/motion.png", "size": "1024x1024", "quality": "medium",
+   "prompt": "Bold high-contrast black-and-white photograph of dynamic folded paper forms frozen mid-motion, dramatic hard raking light, graphic energetic composition, stark, photoreal, no text, no logo"},
+
+  {"out": "assets/img/v5/field.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Abstract dark generative-art texture of countless fine luminous points forming a subtle flowing vector field across a near-black canvas, faint electric-violet glow concentrated in one region, deep space depth, vast empty dark areas, premium minimal aesthetic, no text, no UI, no objects"},
+  {"out": "assets/img/v5/texture.png", "size": "1536x1024", "quality": "medium",
+   "prompt": "Subtle dark atmospheric surface, soft electric-violet to black gradient mist with very fine grain, near-black, minimal, moody, no objects, no text, no logo"}
+]

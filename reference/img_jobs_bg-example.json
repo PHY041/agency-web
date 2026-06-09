@@ -1,0 +1,26 @@
+[
+  {"out": "assets/img/v1/bg-paper.png", "size": "2560x1440", "quality": "medium",
+   "prompt": "Extremely subtle near-white warm bone paper-and-plaster texture, very fine grain, soft even lighting, almost flat, edge-to-edge seamless, no focal subject, designed to sit faintly behind text as a page background, minimalist, no text, no logo"},
+  {"out": "assets/img/v1/band-architecture.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Editorial black-and-white architectural photograph of a single brutalist concrete plane meeting raking daylight, vast calm low-contrast negative space across the upper and left two-thirds for text overlay, fine grain, museum minimalism, fashion-editorial composition, photoreal, no text, no logo, no people"},
+
+  {"out": "assets/img/v2/bg-nebula.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Abstract very dark atmospheric depth field, deep near-black void with a faint cool ice-cyan glow diffusing through soft volumetric haze in one corner, the rest vast empty black, low contrast, cinematic, designed to sit behind text with plenty of calm dark space, premium, photoreal, no objects, no text, no logo"},
+  {"out": "assets/img/v2/bg-atelier.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Wide cinematic photograph of an empty minimalist black atelier interior, a single soft cool light grazing a dark polished wall, deep architectural shadow, vast empty dark floor, moody and quiet, large calm dark zones for text, photoreal, no objects in center, no text, no logo, no people"},
+
+  {"out": "assets/img/v3/bg-linen.png", "size": "2560x1440", "quality": "medium",
+   "prompt": "Soft warm cream linen and bone paper texture, gentle natural daylight, very subtle fold shadows, edge-to-edge seamless, calm and low-contrast, designed to sit faintly behind editorial text, tactile and analog, photoreal, no focal subject, no text, no logo"},
+  {"out": "assets/img/v3/bg-plaster.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Warm bone plaster wall lit by soft directional afternoon daylight casting a gentle gradient and one faint long shadow, vast empty calm surface for text overlay, warm minimal gallery mood, photoreal, no objects, no text, no logo"},
+
+  {"out": "assets/img/v4/band-graphic.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Bold high-contrast black-and-white studio photograph of a single dramatic abstract sculptural form with one hard crisp shadow against a stark off-white seamless backdrop, strong graphic composition built for a duotone treatment and a full-width band behind a large statement, calm areas at left for text, photoreal, no text, no logo"},
+  {"out": "assets/img/v4/bg-concrete.png", "size": "2560x1440", "quality": "medium",
+   "prompt": "Stark off-white concrete and paper surface texture with strong raking directional light and crisp shadow gradient, high-contrast graphic, edge-to-edge, large calm zones, designed to sit behind bold type, photoreal, no focal subject, no text, no logo"},
+
+  {"out": "assets/img/v5/bg-deepfield.png", "size": "2560x1440", "quality": "high",
+   "prompt": "Abstract dark deep-space field of extremely fine faint luminous points scattered across a near-black canvas with a soft electric-violet glow concentrated subtly toward one edge, vast calm empty dark areas for text, premium minimal generative aesthetic, low contrast, photoreal depth, no text, no UI, no objects"},
+  {"out": "assets/img/v5/bg-haze.png", "size": "1536x1024", "quality": "medium",
+   "prompt": "Subtle dark atmospheric gradient of soft electric-violet mist dissolving into near-black with very fine grain, calm and minimal, designed to sit behind text as an ambient section background, photoreal, no objects, no text, no logo"}
+]
