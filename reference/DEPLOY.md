@@ -41,3 +41,12 @@ WebP keeps alpha (logos fine) and is universally supported. The canlah bundle we
 ## The competitor archive is itself a deployable asset
 The `Research/competitor-landing-pages-.../` gallery (index.html + screenshots) deploys the
 same way (WebP the screenshots first) → a browsable "UI/UX reference wall" URL for designers.
+
+## ⚠️ Gotcha: trailing-slash breaks relative asset paths (img 404)
+A multi-page static deploy where each page lives at `/<slug>/index.html` and references
+`./assets/...` will 404 its images when the page is opened WITHOUT a trailing slash
+(`/<slug>` → relative `./assets/x` resolves to the site ROOT `/assets/x`, not `/<slug>/assets/x`).
+Vercel with `cleanUrls` serves `/<slug>` but does NOT add the slash. FIX: set
+`"trailingSlash": true` in vercel.json (308-redirects `/<slug>` → `/<slug>/`). Verify with the
+NO-slash URLs (`tools/check_images.mjs https://site/<slug>` without the slash) — testing only the
+slashed URL hides the bug.
